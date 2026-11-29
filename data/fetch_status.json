@@ -1,5 +1,5 @@
 {
-  "attempted_at_utc": "2026-11-29T08:45:49.875641+00:00",
+  "attempted_at_utc": "2026-11-29T10:35:23.624293+00:00",
   "source_url": "https://www.cmegroup.com/delivery_reports/Gold_Stocks.xls",
   "status": "FAILED",
   "error": "CME HTTP 403; stop, no access-control bypass"
