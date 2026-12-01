@@ -1,14 +1,14 @@
 {
-  "historical_rows": 1297,
-  "last_generated_at_utc": "2026-11-30T06:55:17.931857+00:00",
+  "historical_rows": 1322,
+  "last_generated_at_utc": "2026-12-01T14:56:47.113005+00:00",
   "outputs": [
     {
-      "capture_id": "578a6787f016675edcd90d6cb3f0db805dd4d30d47fe0c69444ebaa61962f6e3",
-      "date": "2026-11-30",
+      "capture_id": "dff302c070594dd89b5627949be4dd0e967dbb6a84499b66caee926b9697ee6f",
+      "date": "2026-12-01",
       "degraded": true,
-      "generated_at_utc": "2026-11-30T06:55:17.931857+00:00",
+      "generated_at_utc": "2026-12-01T14:56:47.113005+00:00",
       "kind": "daily",
-      "revision": "337f842e9b21d098ec77"
+      "revision": "41285783d65de5d30071"
     }
   ],
   "quality": "DEGRADED",
