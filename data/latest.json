@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "source": "CME",
-  "as_of_local_date": "2026-11-30",
+  "as_of_local_date": "2026-12-01",
   "as_of_timezone": "Asia/Kuala_Lumpur",
-  "generated_at_utc": "2026-11-30T13:38:30.512383+00:00",
+  "generated_at_utc": "2026-12-01T09:56:18.685365+00:00",
   "update_status": "FAILED",
   "last_update": {
-    "attempted_at_utc": "2026-11-30T13:38:30.055663+00:00",
+    "attempted_at_utc": "2026-12-01T09:56:18.296954+00:00",
     "source_url": "https://www.cmegroup.com/delivery_reports/Gold_Stocks.xls",
     "status": "FAILED",
     "error": "CME HTTP 403; stop, no access-control bypass"
@@ -63,8 +63,8 @@
       "interpretation": "Do not treat the difference between reports as physical withdrawal; cause is not confirmed."
     }
   ],
-  "report_age_weekdays": 1,
-  "freshness": "WITHIN_AGE_LIMIT",
+  "report_age_weekdays": 2,
+  "freshness": "STALE",
   "freshness_rule": "Report Date age <= 1 weekday; conservative, not a confirmed CME publication calendar",
   "is_latest_confirmed": false,
   "change_1d_oz": -106544.944,
