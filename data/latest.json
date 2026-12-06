@@ -3,10 +3,10 @@
   "source": "CME",
   "as_of_local_date": "2026-12-06",
   "as_of_timezone": "Asia/Kuala_Lumpur",
-  "generated_at_utc": "2026-12-06T07:39:23.648880+00:00",
+  "generated_at_utc": "2026-12-06T08:51:35.865100+00:00",
   "update_status": "FAILED",
   "last_update": {
-    "attempted_at_utc": "2026-12-06T07:39:23.108944+00:00",
+    "attempted_at_utc": "2026-12-06T08:51:35.332139+00:00",
     "source_url": "https://www.cmegroup.com/delivery_reports/Gold_Stocks.xls",
     "status": "FAILED",
     "error": "CME HTTP 403; stop, no access-control bypass"
