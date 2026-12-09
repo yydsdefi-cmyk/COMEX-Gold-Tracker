@@ -1,6 +1,12 @@
 {
-  "attempted_at_utc": "2026-12-09T17:02:33.169405+00:00",
+  "attempted_at_utc": "2026-12-09T17:06:21.903723+00:00",
   "source_url": "https://www.cmegroup.com/delivery_reports/Gold_Stocks.xls",
-  "status": "FAILED",
-  "error": "CME HTTP 403; stop, no access-control bypass"
+  "status": "OK",
+  "imported_reports": 1,
+  "observations": [
+    {
+      "date": "2026-12-07",
+      "sha256": "fb224056bc403eadfffe2b50a9ee77842cb49529fdac01d2b905e84d1489a857"
+    }
+  ]
 }

@@ -1,0 +1,11 @@
+{
+  "captured_at_utc": "2026-12-09T17:06:21.929376+00:00",
+  "date": "2026-12-07",
+  "report_date": "2026-12-08",
+  "sha256": "fb224056bc403eadfffe2b50a9ee77842cb49529fdac01d2b905e84d1489a857",
+  "source_url": "https://www.cmegroup.com/delivery_reports/Gold_Stocks.xls",
+  "method": "official_browser_download",
+  "import_filename": "Gold_Stocks.xls",
+  "http_status": null,
+  "origin_note": "Browser source declared by caller"
+}
