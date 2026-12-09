@@ -62,6 +62,9 @@ NORMAL 仅指总库存单日变化未触发库存阈值，不是黄金市场风�
 ## 失败排查
 
 - Actions 下载超时/403/429：查看 `fetch_status.json`；不绕过 CME 访问控制。云端网络若持续被拒，保留失败状态并换获授权的运行环境。
+- 2026-11-28 起 CME 对 GitHub 云端持续返回 403。替代路径（不绕过访问控制）：在本机用普通浏览器或本机网络下载官方 `Gold_Stocks.xls`，上传到 `data/inbox/`；推送会触发工作流以 `official_browser_download` 方式导入、核对、归档并从 inbox 删除，该次不再尝试直接下载。
+- 本机自动上传：`tools/windows/setup_cme_inbox_task.ps1` 保存仅限本仓库 Contents 读写的细粒度令牌（Windows DPAPI 加密），并建立 Windows 工作排程「COMEX Gold CME upload」每日执行 `cme_inbox_upload.ps1`；报告未变化不上传，CME 拒绝时只记录失败。日志：`%LOCALAPPDATA%\COMEX-Gold-Tracker\upload.log`。电脑关机或休眠时不会更新，云端仍如实显示 FAILED/STALE。
+- 不使用自托管运行器：仓库必须公开（免费 Pages），GitHub 不建议公开仓库使用自托管运行器。
 - Pages 404：核对 Source=GitHub Actions、部署 job 是否成功。
 - `git push` 被拒：核对 Actions 写入权限、main 分支保护及并发人工提交；不强制覆盖。
 - 5D/20D 缺失：当前真实报告不足或存在未分类日期间隙；从已取得的官方报告积累，不填造数据。
