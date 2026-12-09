@@ -19,6 +19,9 @@ on:
       - 'tests/**'
       - 'requirements.txt'
       - '.github/workflows/collect-and-publish.yml'
+      # Official CME XLS files downloaded with a normal browser and uploaded here
+      # are imported when CME refuses GitHub's cloud network (HTTP 403).
+      - 'data/inbox/*.xls'
 
 concurrency:
   group: comex-cloud
@@ -56,13 +59,19 @@ jobs:
           result="$(python -m comex_gold.watchdog --data-dir data)"
           echo "$result"
           echo "collect=$(python -c 'import json,sys; print(str(json.load(sys.stdin)["collect"]).lower())' <<< "$result")" >> "$GITHUB_OUTPUT"
+      - name: Import browser-downloaded official reports from data/inbox
+        id: inbox
+        if: github.event_name == 'push' && hashFiles('data/inbox/*.xls') != ''
+        run: |
+          python -m comex_gold import --method official_browser_download data/inbox/*.xls
+          git rm -q data/inbox/*.xls
       - name: Download, reconcile, archive
         id: collect
-        if: github.event_name != 'schedule' || steps.freshness.outputs.collect == 'true'
+        if: steps.inbox.outcome != 'success' && (github.event_name != 'schedule' || steps.freshness.outputs.collect == 'true')
         continue-on-error: true
         run: python -m comex_gold update --timeout 25 --attempts 2
       - name: Persist history before publishing (including failure status)
-        if: steps.collect.outcome == 'success' || steps.collect.outcome == 'failure'
+        if: steps.inbox.outcome == 'success' || steps.collect.outcome == 'success' || steps.collect.outcome == 'failure'
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
