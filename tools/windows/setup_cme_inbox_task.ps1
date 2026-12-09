@@ -56,3 +56,5 @@ if ($LASTEXITCODE -eq 0) {
 } else {
     Write-Host ('Test FAILED. See the log: {0}' -f (Join-Path $StateDir 'upload.log'))
 }
+Write-Host ''
+Read-Host 'Press Enter to close this window' | Out-Null
