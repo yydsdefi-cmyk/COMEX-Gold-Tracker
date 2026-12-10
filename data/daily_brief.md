@@ -1,7 +1,8 @@
 # COMEX Gold — 官方库存数据
 
-数据生成时间：2026-12-09T17:06:22.361216+00:00
-更新状态：OK；数据时效：STALE
+数据生成时间：2026-12-10T09:36:13.907015+00:00
+更新状态：FAILED；数据时效：STALE
+本次更新失败：CME HTTP 403; stop, no access-control bypass。以下为上次核验数据，不能写成今日新数据。
 库存日期（Activity Date）：**2026-12-07**；报告日期：2026-12-08
 
 单位：troy oz（金衡盎司）；保持 CME Gold Stocks 原始 Combined Total 口径（GC/4GC）。
