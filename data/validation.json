@@ -1,10 +1,8 @@
 {
   "status": "INCOMPLETE",
   "target_count": 20,
-  "verified_report_count": 13,
+  "verified_report_count": 12,
   "candidate_dates": [
-    "2026-11-10",
-    "2026-11-11",
     "2026-11-12",
     "2026-11-13",
     "2026-11-16",
@@ -22,41 +20,11 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09"
   ],
   "verified": [
-    {
-      "activity_date": "2026-11-10",
-      "report_date": "2026-11-11",
-      "sha256": "35f52b2953d09f110706dbb9be6032966a76481e7f995ea202d22abc09ab9c32",
-      "source_url": "https://www.cmegroup.com/delivery_reports/Gold_Stocks.xls",
-      "archive_url": null,
-      "archive_timestamp_utc": null,
-      "cdx_digest_verified": null,
-      "checks_passed": 164,
-      "verified_values_oz": {
-        "total": 22930447.996,
-        "registered": 14241501.372,
-        "eligible": 8688946.624
-      },
-      "provenance_method": "official_https_download"
-    },
-    {
-      "activity_date": "2026-11-11",
-      "report_date": "2026-11-12",
-      "sha256": "4d685ec76dec45b53a575b0f9fc66b9ecee0c1736962f3bbd4586d56eed0b201",
-      "source_url": "https://www.cmegroup.com/delivery_reports/Gold_Stocks.xls",
-      "archive_url": null,
-      "archive_timestamp_utc": null,
-      "cdx_digest_verified": null,
-      "checks_passed": 164,
-      "verified_values_oz": {
-        "total": 22930190.788,
-        "registered": 14241501.372,
-        "eligible": 8688689.416
-      },
-      "provenance_method": "official_https_download"
-    },
     {
       "activity_date": "2026-11-12",
       "report_date": "2026-11-13",
@@ -232,6 +200,22 @@
         "eligible": 8393944.289
       },
       "provenance_method": "official_browser_download"
+    },
+    {
+      "activity_date": "2026-12-09",
+      "report_date": "2026-12-10",
+      "sha256": "c4051e3d264d88463c5f31ba41c89adaeb5dbe45adef7e3da879048f5635c94d",
+      "source_url": "https://www.cmegroup.com/delivery_reports/Gold_Stocks.xls",
+      "archive_url": null,
+      "archive_timestamp_utc": null,
+      "cdx_digest_verified": null,
+      "checks_passed": 164,
+      "verified_values_oz": {
+        "total": 22097158.999,
+        "registered": 13659517.614,
+        "eligible": 8437641.385
+      },
+      "provenance_method": "official_https_download"
     }
   ],
   "not_obtained_dates": [
@@ -241,9 +225,10 @@
     "2026-12-01",
     "2026-12-02",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-08"
   ],
-  "total_observation_count": 64,
+  "total_observation_count": 65,
   "history_continuity_issues": [
     {
       "prior_activity_date": "2026-09-18",
@@ -277,6 +262,22 @@
         "eligible": {
           "prior_total_today_oz": 8384079.432,
           "next_prev_total_oz": 8382044.206
+        }
+      },
+      "interpretation": "Do not treat the difference between reports as physical withdrawal; cause is not confirmed."
+    },
+    {
+      "prior_activity_date": "2026-12-07",
+      "next_activity_date": "2026-12-09",
+      "status": "PREVIOUS_BALANCE_MISMATCH_OR_REVISION",
+      "series": {
+        "total": {
+          "prior_total_today_oz": 22116265.581,
+          "next_prev_total_oz": 22116233.43
+        },
+        "eligible": {
+          "prior_total_today_oz": 8393944.289,
+          "next_prev_total_oz": 8393912.138
         }
       },
       "interpretation": "Do not treat the difference between reports as physical withdrawal; cause is not confirmed."
