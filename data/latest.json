@@ -3,12 +3,12 @@
   "source": "CME",
   "as_of_local_date": "2026-12-12",
   "as_of_timezone": "Asia/Kuala_Lumpur",
-  "generated_at_utc": "2026-12-11T18:19:51.178758+00:00",
-  "update_status": "OK",
+  "generated_at_utc": "2026-12-11T19:31:55.378940+00:00",
+  "update_status": "UNCHANGED",
   "last_update": {
-    "attempted_at_utc": "2026-12-11T18:19:50.404014+00:00",
+    "attempted_at_utc": "2026-12-11T19:31:54.680776+00:00",
     "source_url": "https://www.cmegroup.com/delivery_reports/Gold_Stocks.xls",
-    "status": "OK",
+    "status": "UNCHANGED",
     "imported_reports": 1,
     "observations": [
       {
@@ -46,8 +46,9 @@
       "Content-Length": "16896",
       "Last-Modified": "Thu, 10 Dec 2026 20:04:00 GMT",
       "ETag": "\"b12a48cae3c56900fd9798d6bb431bfa\"",
-      "Date": "Fri, 11 Dec 2026 18:19:50 GMT"
-    }
+      "Date": "Fri, 11 Dec 2026 19:31:55 GMT"
+    },
+    "last_verified_at_utc": "2026-12-11T19:31:55.128768+00:00"
   },
   "observation_count": 65,
   "reconciliation_checks_passed": 164,
