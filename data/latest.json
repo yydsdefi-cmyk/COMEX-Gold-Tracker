@@ -3,40 +3,40 @@
   "source": "CME",
   "as_of_local_date": "2026-12-12",
   "as_of_timezone": "Asia/Kuala_Lumpur",
-  "generated_at_utc": "2026-12-11T19:31:55.378940+00:00",
-  "update_status": "UNCHANGED",
+  "generated_at_utc": "2026-12-12T11:04:56.241666+00:00",
+  "update_status": "OK",
   "last_update": {
-    "attempted_at_utc": "2026-12-11T19:31:54.680776+00:00",
+    "attempted_at_utc": "2026-12-12T11:04:55.642640+00:00",
     "source_url": "https://www.cmegroup.com/delivery_reports/Gold_Stocks.xls",
-    "status": "UNCHANGED",
+    "status": "OK",
     "imported_reports": 1,
     "observations": [
       {
-        "date": "2026-12-09",
-        "sha256": "c4051e3d264d88463c5f31ba41c89adaeb5dbe45adef7e3da879048f5635c94d"
+        "date": "2026-12-10",
+        "sha256": "f4ee5b8656c95c0277130b37eb8035806892216e80435f6135d4d9b8297850f1"
       }
     ]
   },
   "available": true,
   "status": "NORMAL",
-  "date": "2026-12-09",
-  "activity_date": "2026-12-09",
-  "report_date": "2026-12-10",
+  "date": "2026-12-10",
+  "activity_date": "2026-12-10",
+  "report_date": "2026-12-11",
   "unit": "troy_oz",
   "scope": "CME Gold Stocks official combined report (GC and 4GC)",
-  "total_oz": 22097158.999,
-  "registered_oz": 13659517.614,
-  "eligible_oz": 8437641.385,
-  "registered_ratio": 61.815719,
-  "pledged_oz": 1822950.563,
+  "total_oz": 21968201.808,
+  "registered_oz": 13658360.178,
+  "eligible_oz": 8309841.63,
+  "registered_ratio": 62.173319,
+  "pledged_oz": 1821310.862,
   "pledged_accounting": "subset_of_registered_verified_by_reconciliation",
   "provenance": {
     "source": "CME",
     "source_url": "https://www.cmegroup.com/delivery_reports/Gold_Stocks.xls",
     "source_page": "https://www.cmegroup.com/solutions/clearing/operations-and-deliveries/nymex-delivery-notices.html",
-    "captured_at_utc": "2026-12-11T18:19:50.749676+00:00",
-    "raw_path": "raw/2026-12-09/c4051e3d264d88463c5f31ba41c89adaeb5dbe45adef7e3da879048f5635c94d.xls",
-    "sha256": "c4051e3d264d88463c5f31ba41c89adaeb5dbe45adef7e3da879048f5635c94d",
+    "captured_at_utc": "2026-12-12T11:04:55.850051+00:00",
+    "raw_path": "raw/2026-12-10/f4ee5b8656c95c0277130b37eb8035806892216e80435f6135d4d9b8297850f1.xls",
+    "sha256": "f4ee5b8656c95c0277130b37eb8035806892216e80435f6135d4d9b8297850f1",
     "bytes": 16896,
     "method": "official_https_download",
     "http_status": 200,
@@ -44,13 +44,12 @@
     "headers": {
       "Content-Type": "application/vnd.ms-excel",
       "Content-Length": "16896",
-      "Last-Modified": "Thu, 10 Dec 2026 20:04:00 GMT",
-      "ETag": "\"b12a48cae3c56900fd9798d6bb431bfa\"",
-      "Date": "Fri, 11 Dec 2026 19:31:55 GMT"
-    },
-    "last_verified_at_utc": "2026-12-11T19:31:55.128768+00:00"
+      "Last-Modified": "Fri, 11 Dec 2026 20:04:13 GMT",
+      "ETag": "\"80bf95453a15380ba52b1c8cf2eb87be\"",
+      "Date": "Sat, 12 Dec 2026 11:04:55 GMT"
+    }
   },
-  "observation_count": 65,
+  "observation_count": 66,
   "reconciliation_checks_passed": 164,
   "history_continuity_issues": [
     {
@@ -106,16 +105,16 @@
       "interpretation": "Do not treat the difference between reports as physical withdrawal; cause is not confirmed."
     }
   ],
-  "report_age_weekdays": 1,
+  "report_age_weekdays": 0,
   "freshness": "WITHIN_AGE_LIMIT",
   "freshness_rule": "Report Date age <= 1 weekday; conservative, not a confirmed CME publication calendar",
   "is_latest_confirmed": false,
-  "change_1d_oz": -19074.431,
-  "change_1d_pct": -0.086246,
-  "registered_change_1d_oz": -62803.678,
-  "registered_change_1d_pct": -0.457675,
-  "eligible_change_1d_oz": 43729.247,
-  "eligible_change_1d_pct": 0.520964,
+  "change_1d_oz": -128957.191,
+  "change_1d_pct": -0.583592,
+  "registered_change_1d_oz": -1157.436,
+  "registered_change_1d_pct": -0.008473,
+  "eligible_change_1d_oz": -127799.755,
+  "eligible_change_1d_pct": -1.514638,
   "change_5d_oz": null,
   "change_5d_pct": null,
   "registered_change_5d_oz": null,
@@ -154,31 +153,31 @@
   },
   "movements": {
     "registered": {
-      "previous_oz": 13722321.292,
+      "previous_oz": 13659517.614,
       "received_oz": 0.0,
       "withdrawn_oz": 0.0,
       "net_change_oz": 0.0,
-      "adjustment_oz": -62803.678
+      "adjustment_oz": -1157.436
     },
     "pledged": {
-      "previous_oz": 1822950.563,
+      "previous_oz": 1821310.862,
       "received_oz": null,
       "withdrawn_oz": null,
       "net_change_oz": null,
       "adjustment_oz": null
     },
     "eligible": {
-      "previous_oz": 8393912.138,
+      "previous_oz": 8437641.385,
       "received_oz": 0.0,
-      "withdrawn_oz": 19074.431,
-      "net_change_oz": -19074.431,
-      "adjustment_oz": 62803.678
+      "withdrawn_oz": 128957.191,
+      "net_change_oz": -128957.191,
+      "adjustment_oz": 1157.436
     },
     "total": {
-      "previous_oz": 22116233.43,
+      "previous_oz": 22097158.999,
       "received_oz": 0.0,
-      "withdrawn_oz": 19074.431,
-      "net_change_oz": -19074.431,
+      "withdrawn_oz": 128957.191,
+      "net_change_oz": -128957.191,
       "adjustment_oz": 0.0
     }
   },
