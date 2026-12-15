@@ -1,12 +1,12 @@
 {
-  "attempted_at_utc": "2026-12-14T19:12:39.992685+00:00",
+  "attempted_at_utc": "2026-12-15T15:25:08.784146+00:00",
   "source_url": "https://www.cmegroup.com/delivery_reports/Gold_Stocks.xls",
-  "status": "UNCHANGED",
+  "status": "OK",
   "imported_reports": 1,
   "observations": [
     {
-      "date": "2026-12-10",
-      "sha256": "f4ee5b8656c95c0277130b37eb8035806892216e80435f6135d4d9b8297850f1"
+      "date": "2026-12-11",
+      "sha256": "5901cbcd13d135e6375d6029fd7642f4970a7bef5ced7a4679239c12d3dd1655"
     }
   ]
 }
