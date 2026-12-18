@@ -1,0 +1,17 @@
+{
+  "captured_at_utc": "2026-12-18T00:34:17.395784+00:00",
+  "date": "2026-12-16",
+  "report_date": "2026-12-17",
+  "sha256": "56185820a71b68aa5327c25ec3082b0e2b288cd0ce9812539dcb2d336376fff1",
+  "source_url": "https://www.cmegroup.com/delivery_reports/Gold_Stocks.xls",
+  "method": "official_https_download",
+  "http_status": 200,
+  "final_url": "https://www.cmegroup.com/delivery_reports/Gold_Stocks.xls",
+  "headers": {
+    "Content-Type": "application/vnd.ms-excel",
+    "Content-Length": "16896",
+    "Last-Modified": "Thu, 17 Dec 2026 20:03:37 GMT",
+    "ETag": "\"69c4a96db9d6ce4142eeef9d602b47ad\"",
+    "Date": "Fri, 18 Dec 2026 00:34:17 GMT"
+  }
+}

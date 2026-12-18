@@ -1,35 +1,35 @@
 # COMEX Gold — 官方库存数据
 
-数据生成时间：2026-12-17T01:46:57.898754+00:00
+数据生成时间：2026-12-18T00:34:17.653765+00:00
 更新状态：OK；数据时效：WITHIN_AGE_LIMIT
-库存日期（Activity Date）：**2026-12-15**；报告日期：2026-12-16
+库存日期（Activity Date）：**2026-12-16**；报告日期：2026-12-17
 
 单位：troy oz（金衡盎司）；保持 CME Gold Stocks 原始 Combined Total 口径（GC/4GC）。
 
 | 项目 | 库存 | 单日变化 | 单日变化 % |
 |---|---:|---:|---:|
-| Combined Total | 21,901,587.372 | -14,529.820 | -0.066297% |
-| Registered | 13,658,360.178 | +0.000 | 0.000000% |
-| Eligible | 8,243,227.194 | -14,529.820 | -0.175954% |
+| Combined Total | 21,901,587.372 | +0.000 | 0.000000% |
+| Registered | 13,649,004.237 | -9,355.941 | -0.068500% |
+| Eligible | 8,252,583.135 | +9,355.941 | 0.113499% |
 
-Registered Ratio：62.362421%
+Registered Ratio：62.319703%
 库存变化分级：NORMAL（用户阈值，非 CME 风险评级）。
 
 单日变化直接核对 CME PREV TOTAL 与 TOTAL TODAY；不补造前一个日期的历史记录。
-5D 变化：暂不可计算（MISSING_WEEKDAY_OR_UNCONFIRMED_HOLIDAY）。
+5D 变化：-0.885053%（AVAILABLE_CONSECUTIVE_WEEKDAYS）。
 10D 变化：暂不可计算（MISSING_WEEKDAY_OR_UNCONFIRMED_HOLIDAY）。
 20D 变化：暂不可计算（MISSING_WEEKDAY_OR_UNCONFIRMED_HOLIDAY）。
 
 | 库存分类 | 5D 变化 | 10D 变化 | 20D 变化 |
 |---|---:|---:|---:|
-| Registered | 暂不可计算 | 暂不可计算 | 暂不可计算 |
-| Eligible | 暂不可计算 | 暂不可计算 | 暂不可计算 |
+| Registered | -10,513.377 oz / -0.076967% | 暂不可计算 | 暂不可计算 |
+| Eligible | -185,058.250 oz / -2.193246% | 暂不可计算 | 暂不可计算 |
 历史余额衔接异常：2026-09-18 → 2026-09-21；2026-11-25 → 2026-12-07；2026-12-07 → 2026-12-09。相邻报告前后余额不一致，原因未确认，不能解读为同量实物出库。
 
 Pledged 已在 Registered 内，不另加；Eligible 单独下降不等于交割黄金短缺。
-Registered 快速下降标记：False；连续下降标记：None
-原始报告 SHA-256：`71c1b1083ce35ad08f7b8a7764fbb55599c20f95096506a6400d1c90d8a7bed9`
-原始文件：`raw/2026-12-15/71c1b1083ce35ad08f7b8a7764fbb55599c20f95096506a6400d1c90d8a7bed9.xls`
+Registered 快速下降标记：False；连续下降标记：False
+原始报告 SHA-256：`56185820a71b68aa5327c25ec3082b0e2b288cd0ce9812539dcb2d336376fff1`
+原始文件：`raw/2026-12-16/56185820a71b68aa5327c25ec3082b0e2b288cd0ce9812539dcb2d336376fff1.xls`
 
 20 日核验进度：12/20（INCOMPLETE）。
 未取得日期只是工作日候选，不代表已确认的 CME 交易日。
