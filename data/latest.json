@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "source": "CME",
-  "as_of_local_date": "2026-12-20",
+  "as_of_local_date": "2026-12-21",
   "as_of_timezone": "Asia/Kuala_Lumpur",
-  "generated_at_utc": "2026-12-19T23:52:07.038556+00:00",
+  "generated_at_utc": "2026-12-21T00:23:53.121582+00:00",
   "update_status": "UNCHANGED",
   "last_update": {
-    "attempted_at_utc": "2026-12-19T23:52:06.221391+00:00",
+    "attempted_at_utc": "2026-12-21T00:23:52.505789+00:00",
     "source_url": "https://www.cmegroup.com/delivery_reports/Gold_Stocks.xls",
     "status": "UNCHANGED",
     "imported_reports": 1,
@@ -46,9 +46,9 @@
       "Content-Length": "16896",
       "Last-Modified": "Fri, 18 Dec 2026 20:04:06 GMT",
       "ETag": "\"bc1bdb36e560f1a08adc250bf9cb3bf6\"",
-      "Date": "Sat, 19 Dec 2026 23:52:06 GMT"
+      "Date": "Mon, 21 Dec 2026 00:23:52 GMT"
     },
-    "last_verified_at_utc": "2026-12-19T23:52:06.585828+00:00"
+    "last_verified_at_utc": "2026-12-21T00:23:52.842578+00:00"
   },
   "observation_count": 71,
   "reconciliation_checks_passed": 164,
@@ -106,7 +106,7 @@
       "interpretation": "Do not treat the difference between reports as physical withdrawal; cause is not confirmed."
     }
   ],
-  "report_age_weekdays": 0,
+  "report_age_weekdays": 1,
   "freshness": "WITHIN_AGE_LIMIT",
   "freshness_rule": "Report Date age <= 1 weekday; conservative, not a confirmed CME publication calendar",
   "is_latest_confirmed": false,
