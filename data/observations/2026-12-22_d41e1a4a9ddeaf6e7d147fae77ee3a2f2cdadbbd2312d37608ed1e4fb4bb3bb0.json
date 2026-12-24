@@ -1,0 +1,793 @@
+{
+  "report_date": "2026-12-23",
+  "date": "2026-12-22",
+  "unit": "troy_oz",
+  "scope": "CME Gold Stocks official combined report (GC and 4GC)",
+  "pledged_accounting": "subset_of_registered_verified_by_reconciliation",
+  "summary": {
+    "registered": {
+      "row": 78,
+      "balances": {
+        "previous": 13260853734,
+        "received": 0,
+        "withdrawn": 0,
+        "net_change": 0,
+        "adjustment": -1786374,
+        "today": 13259067360
+      }
+    },
+    "pledged": {
+      "row": 79,
+      "balances": {
+        "previous": 1775143986,
+        "received": null,
+        "withdrawn": null,
+        "net_change": null,
+        "adjustment": null,
+        "today": 1775143986
+      }
+    },
+    "eligible": {
+      "row": 80,
+      "balances": {
+        "previous": 8638708125,
+        "received": 0,
+        "withdrawn": 192906,
+        "net_change": -192906,
+        "adjustment": 1786374,
+        "today": 8640301593
+      }
+    },
+    "total": {
+      "row": 81,
+      "balances": {
+        "previous": 21899561859,
+        "received": 0,
+        "withdrawn": 192906,
+        "net_change": -192906,
+        "adjustment": 0,
+        "today": 21899368953
+      }
+    }
+  },
+  "depositories": [
+    {
+      "name": "ASAHI DEPOSITORY LLC",
+      "row": 13,
+      "enhanced_delivery": false,
+      "categories": {
+        "registered": {
+          "row": 14,
+          "balances": {
+            "previous": 1553147699,
+            "received": 0,
+            "withdrawn": 0,
+            "net_change": 0,
+            "adjustment": 0,
+            "today": 1553147699
+          }
+        },
+        "pledged": {
+          "row": 15,
+          "balances": {
+            "previous": 215443997,
+            "received": null,
+            "withdrawn": null,
+            "net_change": null,
+            "adjustment": null,
+            "today": 215443997
+          }
+        },
+        "eligible": {
+          "row": 16,
+          "balances": {
+            "previous": 331864350,
+            "received": 0,
+            "withdrawn": 0,
+            "net_change": 0,
+            "adjustment": 0,
+            "today": 331864350
+          }
+        },
+        "total": {
+          "row": 17,
+          "balances": {
+            "previous": 1885012049,
+            "received": 0,
+            "withdrawn": 0,
+            "net_change": 0,
+            "adjustment": 0,
+            "today": 1885012049
+          }
+        }
+      }
+    },
+    {
+      "name": "BRINK'S, INC.",
+      "row": 19,
+      "enhanced_delivery": false,
+      "categories": {
+        "registered": {
+          "row": 20,
+          "balances": {
+            "previous": 4863309417,
+            "received": 0,
+            "withdrawn": 0,
+            "net_change": 0,
+            "adjustment": -1786374,
+            "today": 4861523043
+          }
+        },
+        "pledged": {
+          "row": 21,
+          "balances": {
+            "previous": 616750360,
+            "received": null,
+            "withdrawn": null,
+            "net_change": null,
+            "adjustment": null,
+            "today": 616750360
+          }
+        },
+        "eligible": {
+          "row": 22,
+          "balances": {
+            "previous": 1824452372,
+            "received": 0,
+            "withdrawn": 0,
+            "net_change": 0,
+            "adjustment": 1786374,
+            "today": 1826238746
+          }
+        },
+        "total": {
+          "row": 23,
+          "balances": {
+            "previous": 6687761789,
+            "received": 0,
+            "withdrawn": 0,
+            "net_change": 0,
+            "adjustment": 0,
+            "today": 6687761789
+          }
+        }
+      }
+    },
+    {
+      "name": "DELAWARE DEPOSITORY",
+      "row": 25,
+      "enhanced_delivery": false,
+      "categories": {
+        "registered": {
+          "row": 26,
+          "balances": {
+            "previous": 58955354,
+            "received": 0,
+            "withdrawn": 0,
+            "net_change": 0,
+            "adjustment": 0,
+            "today": 58955354
+          }
+        },
+        "pledged": {
+          "row": 27,
+          "balances": {
+            "previous": 6501656,
+            "received": null,
+            "withdrawn": null,
+            "net_change": null,
+            "adjustment": null,
+            "today": 6501656
+          }
+        },
+        "eligible": {
+          "row": 28,
+          "balances": {
+            "previous": 121135238,
+            "received": 0,
+            "withdrawn": 0,
+            "net_change": 0,
+            "adjustment": 0,
+            "today": 121135238
+          }
+        },
+        "total": {
+          "row": 29,
+          "balances": {
+            "previous": 180090592,
+            "received": 0,
+            "withdrawn": 0,
+            "net_change": 0,
+            "adjustment": 0,
+            "today": 180090592
+          }
+        }
+      }
+    },
+    {
+      "name": "HSBC BANK, USA",
+      "row": 31,
+      "enhanced_delivery": false,
+      "categories": {
+        "registered": {
+          "row": 32,
+          "balances": {
+            "previous": 1412532443,
+            "received": 0,
+            "withdrawn": 0,
+            "net_change": 0,
+            "adjustment": 0,
+            "today": 1412532443
+          }
+        },
+        "pledged": {
+          "row": 33,
+          "balances": {
+            "previous": 152483877,
+            "received": null,
+            "withdrawn": null,
+            "net_change": null,
+            "adjustment": null,
+            "today": 152483877
+          }
+        },
+        "eligible": {
+          "row": 34,
+          "balances": {
+            "previous": 3563043111,
+            "received": 0,
+            "withdrawn": 0,
+            "net_change": 0,
+            "adjustment": 0,
+            "today": 3563043111
+          }
+        },
+        "total": {
+          "row": 35,
+          "balances": {
+            "previous": 4975575554,
+            "received": 0,
+            "withdrawn": 0,
+            "net_change": 0,
+            "adjustment": 0,
+            "today": 4975575554
+          }
+        }
+      }
+    },
+    {
+      "name": "INTERNATIONAL DEPOSITORY SERVICES OF DELAWARE",
+      "row": 37,
+      "enhanced_delivery": false,
+      "categories": {
+        "registered": {
+          "row": 38,
+          "balances": {
+            "previous": 98474344,
+            "received": 0,
+            "withdrawn": 0,
+            "net_change": 0,
+            "adjustment": 0,
+            "today": 98474344
+          }
+        },
+        "pledged": {
+          "row": 39,
+          "balances": {
+            "previous": 1060959,
+            "received": null,
+            "withdrawn": null,
+            "net_change": null,
+            "adjustment": null,
+            "today": 1060959
+          }
+        },
+        "eligible": {
+          "row": 40,
+          "balances": {
+            "previous": 835926,
+            "received": 0,
+            "withdrawn": 0,
+            "net_change": 0,
+            "adjustment": 0,
+            "today": 835926
+          }
+        },
+        "total": {
+          "row": 41,
+          "balances": {
+            "previous": 99310270,
+            "received": 0,
+            "withdrawn": 0,
+            "net_change": 0,
+            "adjustment": 0,
+            "today": 99310270
+          }
+        }
+      }
+    },
+    {
+      "name": "JP MORGAN CHASE BANK NA",
+      "row": 43,
+      "enhanced_delivery": false,
+      "categories": {
+        "registered": {
+          "row": 44,
+          "balances": {
+            "previous": 1891726792,
+            "received": 0,
+            "withdrawn": 0,
+            "net_change": 0,
+            "adjustment": 0,
+            "today": 1891726792
+          }
+        },
+        "pledged": {
+          "row": 45,
+          "balances": {
+            "previous": 600231708,
+            "received": null,
+            "withdrawn": null,
+            "net_change": null,
+            "adjustment": null,
+            "today": 600231708
+          }
+        },
+        "eligible": {
+          "row": 46,
+          "balances": {
+            "previous": 1906695450,
+            "received": 0,
+            "withdrawn": 0,
+            "net_change": 0,
+            "adjustment": 0,
+            "today": 1906695450
+          }
+        },
+        "total": {
+          "row": 47,
+          "balances": {
+            "previous": 3798422242,
+            "received": 0,
+            "withdrawn": 0,
+            "net_change": 0,
+            "adjustment": 0,
+            "today": 3798422242
+          }
+        }
+      }
+    },
+    {
+      "name": "LOOMIS INTERNATIONAL (US) LLC",
+      "row": 49,
+      "enhanced_delivery": false,
+      "categories": {
+        "registered": {
+          "row": 50,
+          "balances": {
+            "previous": 520648668,
+            "received": 0,
+            "withdrawn": 0,
+            "net_change": 0,
+            "adjustment": 0,
+            "today": 520648668
+          }
+        },
+        "pledged": {
+          "row": 51,
+          "balances": {
+            "previous": 103911594,
+            "received": null,
+            "withdrawn": null,
+            "net_change": null,
+            "adjustment": null,
+            "today": 103911594
+          }
+        },
+        "eligible": {
+          "row": 52,
+          "balances": {
+            "previous": 145159305,
+            "received": 0,
+            "withdrawn": 192906,
+            "net_change": -192906,
+            "adjustment": 0,
+            "today": 144966399
+          }
+        },
+        "total": {
+          "row": 53,
+          "balances": {
+            "previous": 665807973,
+            "received": 0,
+            "withdrawn": 192906,
+            "net_change": -192906,
+            "adjustment": 0,
+            "today": 665615067
+          }
+        }
+      }
+    },
+    {
+      "name": "MALCA-AMIT USA, LLC",
+      "row": 55,
+      "enhanced_delivery": false,
+      "categories": {
+        "registered": {
+          "row": 56,
+          "balances": {
+            "previous": 1468255759,
+            "received": 0,
+            "withdrawn": 0,
+            "net_change": 0,
+            "adjustment": 0,
+            "today": 1468255759
+          }
+        },
+        "pledged": {
+          "row": 57,
+          "balances": {
+            "previous": 22900598,
+            "received": null,
+            "withdrawn": null,
+            "net_change": null,
+            "adjustment": null,
+            "today": 22900598
+          }
+        },
+        "eligible": {
+          "row": 58,
+          "balances": {
+            "previous": 74372836,
+            "received": 0,
+            "withdrawn": 0,
+            "net_change": 0,
+            "adjustment": 0,
+            "today": 74372836
+          }
+        },
+        "total": {
+          "row": 59,
+          "balances": {
+            "previous": 1542628595,
+            "received": 0,
+            "withdrawn": 0,
+            "net_change": 0,
+            "adjustment": 0,
+            "today": 1542628595
+          }
+        }
+      }
+    },
+    {
+      "name": "MANFRA, TORDELLA & BROOKES, LLC",
+      "row": 61,
+      "enhanced_delivery": false,
+      "categories": {
+        "registered": {
+          "row": 62,
+          "balances": {
+            "previous": 1198871483,
+            "received": 0,
+            "withdrawn": 0,
+            "net_change": 0,
+            "adjustment": 0,
+            "today": 1198871483
+          }
+        },
+        "pledged": {
+          "row": 63,
+          "balances": {
+            "previous": 55659047,
+            "received": null,
+            "withdrawn": null,
+            "net_change": null,
+            "adjustment": null,
+            "today": 55659047
+          }
+        },
+        "eligible": {
+          "row": 64,
+          "balances": {
+            "previous": 643210318,
+            "received": 0,
+            "withdrawn": 0,
+            "net_change": 0,
+            "adjustment": 0,
+            "today": 643210318
+          }
+        },
+        "total": {
+          "row": 65,
+          "balances": {
+            "previous": 1842081801,
+            "received": 0,
+            "withdrawn": 0,
+            "net_change": 0,
+            "adjustment": 0,
+            "today": 1842081801
+          }
+        }
+      }
+    },
+    {
+      "name": "STONEX PRECIOUS METALS LLC",
+      "row": 67,
+      "enhanced_delivery": false,
+      "categories": {
+        "registered": {
+          "row": 68,
+          "balances": {
+            "previous": 149229947,
+            "received": 0,
+            "withdrawn": 0,
+            "net_change": 0,
+            "adjustment": 0,
+            "today": 149229947
+          }
+        },
+        "pledged": {
+          "row": 69,
+          "balances": {
+            "previous": 200190,
+            "received": null,
+            "withdrawn": null,
+            "net_change": null,
+            "adjustment": null,
+            "today": 200190
+          }
+        },
+        "eligible": {
+          "row": 70,
+          "balances": {
+            "previous": 22923663,
+            "received": 0,
+            "withdrawn": 0,
+            "net_change": 0,
+            "adjustment": 0,
+            "today": 22923663
+          }
+        },
+        "total": {
+          "row": 71,
+          "balances": {
+            "previous": 172153610,
+            "received": 0,
+            "withdrawn": 0,
+            "net_change": 0,
+            "adjustment": 0,
+            "today": 172153610
+          }
+        }
+      }
+    },
+    {
+      "name": "TEXAS PRECIOUS METALS, LLC",
+      "row": 73,
+      "enhanced_delivery": false,
+      "categories": {
+        "registered": {
+          "row": 74,
+          "balances": {
+            "previous": 45701828,
+            "received": 0,
+            "withdrawn": 0,
+            "net_change": 0,
+            "adjustment": 0,
+            "today": 45701828
+          }
+        },
+        "eligible": {
+          "row": 75,
+          "balances": {
+            "previous": 5015556,
+            "received": 0,
+            "withdrawn": 0,
+            "net_change": 0,
+            "adjustment": 0,
+            "today": 5015556
+          }
+        },
+        "total": {
+          "row": 76,
+          "balances": {
+            "previous": 50717384,
+            "received": 0,
+            "withdrawn": 0,
+            "net_change": 0,
+            "adjustment": 0,
+            "today": 50717384
+          }
+        }
+      }
+    }
+  ],
+  "checks": [
+    "summary/registered: net movement",
+    "summary/registered: balance bridge",
+    "summary/eligible: net movement",
+    "summary/eligible: balance bridge",
+    "summary/total: net movement",
+    "summary/total: balance bridge",
+    "summary: registered + eligible / previous",
+    "summary: registered + eligible / received",
+    "summary: registered + eligible / withdrawn",
+    "summary: registered + eligible / net_change",
+    "summary: registered + eligible / adjustment",
+    "summary: registered + eligible / today",
+    "ASAHI DEPOSITORY LLC/registered: net movement",
+    "ASAHI DEPOSITORY LLC/registered: balance bridge",
+    "ASAHI DEPOSITORY LLC/eligible: net movement",
+    "ASAHI DEPOSITORY LLC/eligible: balance bridge",
+    "ASAHI DEPOSITORY LLC/total: net movement",
+    "ASAHI DEPOSITORY LLC/total: balance bridge",
+    "ASAHI DEPOSITORY LLC: registered + eligible / previous",
+    "ASAHI DEPOSITORY LLC: registered + eligible / received",
+    "ASAHI DEPOSITORY LLC: registered + eligible / withdrawn",
+    "ASAHI DEPOSITORY LLC: registered + eligible / net_change",
+    "ASAHI DEPOSITORY LLC: registered + eligible / adjustment",
+    "ASAHI DEPOSITORY LLC: registered + eligible / today",
+    "BRINK'S, INC./registered: net movement",
+    "BRINK'S, INC./registered: balance bridge",
+    "BRINK'S, INC./eligible: net movement",
+    "BRINK'S, INC./eligible: balance bridge",
+    "BRINK'S, INC./total: net movement",
+    "BRINK'S, INC./total: balance bridge",
+    "BRINK'S, INC.: registered + eligible / previous",
+    "BRINK'S, INC.: registered + eligible / received",
+    "BRINK'S, INC.: registered + eligible / withdrawn",
+    "BRINK'S, INC.: registered + eligible / net_change",
+    "BRINK'S, INC.: registered + eligible / adjustment",
+    "BRINK'S, INC.: registered + eligible / today",
+    "DELAWARE DEPOSITORY/registered: net movement",
+    "DELAWARE DEPOSITORY/registered: balance bridge",
+    "DELAWARE DEPOSITORY/eligible: net movement",
+    "DELAWARE DEPOSITORY/eligible: balance bridge",
+    "DELAWARE DEPOSITORY/total: net movement",
+    "DELAWARE DEPOSITORY/total: balance bridge",
+    "DELAWARE DEPOSITORY: registered + eligible / previous",
+    "DELAWARE DEPOSITORY: registered + eligible / received",
+    "DELAWARE DEPOSITORY: registered + eligible / withdrawn",
+    "DELAWARE DEPOSITORY: registered + eligible / net_change",
+    "DELAWARE DEPOSITORY: registered + eligible / adjustment",
+    "DELAWARE DEPOSITORY: registered + eligible / today",
+    "HSBC BANK, USA/registered: net movement",
+    "HSBC BANK, USA/registered: balance bridge",
+    "HSBC BANK, USA/eligible: net movement",
+    "HSBC BANK, USA/eligible: balance bridge",
+    "HSBC BANK, USA/total: net movement",
+    "HSBC BANK, USA/total: balance bridge",
+    "HSBC BANK, USA: registered + eligible / previous",
+    "HSBC BANK, USA: registered + eligible / received",
+    "HSBC BANK, USA: registered + eligible / withdrawn",
+    "HSBC BANK, USA: registered + eligible / net_change",
+    "HSBC BANK, USA: registered + eligible / adjustment",
+    "HSBC BANK, USA: registered + eligible / today",
+    "INTERNATIONAL DEPOSITORY SERVICES OF DELAWARE/registered: net movement",
+    "INTERNATIONAL DEPOSITORY SERVICES OF DELAWARE/registered: balance bridge",
+    "INTERNATIONAL DEPOSITORY SERVICES OF DELAWARE/eligible: net movement",
+    "INTERNATIONAL DEPOSITORY SERVICES OF DELAWARE/eligible: balance bridge",
+    "INTERNATIONAL DEPOSITORY SERVICES OF DELAWARE/total: net movement",
+    "INTERNATIONAL DEPOSITORY SERVICES OF DELAWARE/total: balance bridge",
+    "INTERNATIONAL DEPOSITORY SERVICES OF DELAWARE: registered + eligible / previous",
+    "INTERNATIONAL DEPOSITORY SERVICES OF DELAWARE: registered + eligible / received",
+    "INTERNATIONAL DEPOSITORY SERVICES OF DELAWARE: registered + eligible / withdrawn",
+    "INTERNATIONAL DEPOSITORY SERVICES OF DELAWARE: registered + eligible / net_change",
+    "INTERNATIONAL DEPOSITORY SERVICES OF DELAWARE: registered + eligible / adjustment",
+    "INTERNATIONAL DEPOSITORY SERVICES OF DELAWARE: registered + eligible / today",
+    "JP MORGAN CHASE BANK NA/registered: net movement",
+    "JP MORGAN CHASE BANK NA/registered: balance bridge",
+    "JP MORGAN CHASE BANK NA/eligible: net movement",
+    "JP MORGAN CHASE BANK NA/eligible: balance bridge",
+    "JP MORGAN CHASE BANK NA/total: net movement",
+    "JP MORGAN CHASE BANK NA/total: balance bridge",
+    "JP MORGAN CHASE BANK NA: registered + eligible / previous",
+    "JP MORGAN CHASE BANK NA: registered + eligible / received",
+    "JP MORGAN CHASE BANK NA: registered + eligible / withdrawn",
+    "JP MORGAN CHASE BANK NA: registered + eligible / net_change",
+    "JP MORGAN CHASE BANK NA: registered + eligible / adjustment",
+    "JP MORGAN CHASE BANK NA: registered + eligible / today",
+    "LOOMIS INTERNATIONAL (US) LLC/registered: net movement",
+    "LOOMIS INTERNATIONAL (US) LLC/registered: balance bridge",
+    "LOOMIS INTERNATIONAL (US) LLC/eligible: net movement",
+    "LOOMIS INTERNATIONAL (US) LLC/eligible: balance bridge",
+    "LOOMIS INTERNATIONAL (US) LLC/total: net movement",
+    "LOOMIS INTERNATIONAL (US) LLC/total: balance bridge",
+    "LOOMIS INTERNATIONAL (US) LLC: registered + eligible / previous",
+    "LOOMIS INTERNATIONAL (US) LLC: registered + eligible / received",
+    "LOOMIS INTERNATIONAL (US) LLC: registered + eligible / withdrawn",
+    "LOOMIS INTERNATIONAL (US) LLC: registered + eligible / net_change",
+    "LOOMIS INTERNATIONAL (US) LLC: registered + eligible / adjustment",
+    "LOOMIS INTERNATIONAL (US) LLC: registered + eligible / today",
+    "MALCA-AMIT USA, LLC/registered: net movement",
+    "MALCA-AMIT USA, LLC/registered: balance bridge",
+    "MALCA-AMIT USA, LLC/eligible: net movement",
+    "MALCA-AMIT USA, LLC/eligible: balance bridge",
+    "MALCA-AMIT USA, LLC/total: net movement",
+    "MALCA-AMIT USA, LLC/total: balance bridge",
+    "MALCA-AMIT USA, LLC: registered + eligible / previous",
+    "MALCA-AMIT USA, LLC: registered + eligible / received",
+    "MALCA-AMIT USA, LLC: registered + eligible / withdrawn",
+    "MALCA-AMIT USA, LLC: registered + eligible / net_change",
+    "MALCA-AMIT USA, LLC: registered + eligible / adjustment",
+    "MALCA-AMIT USA, LLC: registered + eligible / today",
+    "MANFRA, TORDELLA & BROOKES, LLC/registered: net movement",
+    "MANFRA, TORDELLA & BROOKES, LLC/registered: balance bridge",
+    "MANFRA, TORDELLA & BROOKES, LLC/eligible: net movement",
+    "MANFRA, TORDELLA & BROOKES, LLC/eligible: balance bridge",
+    "MANFRA, TORDELLA & BROOKES, LLC/total: net movement",
+    "MANFRA, TORDELLA & BROOKES, LLC/total: balance bridge",
+    "MANFRA, TORDELLA & BROOKES, LLC: registered + eligible / previous",
+    "MANFRA, TORDELLA & BROOKES, LLC: registered + eligible / received",
+    "MANFRA, TORDELLA & BROOKES, LLC: registered + eligible / withdrawn",
+    "MANFRA, TORDELLA & BROOKES, LLC: registered + eligible / net_change",
+    "MANFRA, TORDELLA & BROOKES, LLC: registered + eligible / adjustment",
+    "MANFRA, TORDELLA & BROOKES, LLC: registered + eligible / today",
+    "STONEX PRECIOUS METALS LLC/registered: net movement",
+    "STONEX PRECIOUS METALS LLC/registered: balance bridge",
+    "STONEX PRECIOUS METALS LLC/eligible: net movement",
+    "STONEX PRECIOUS METALS LLC/eligible: balance bridge",
+    "STONEX PRECIOUS METALS LLC/total: net movement",
+    "STONEX PRECIOUS METALS LLC/total: balance bridge",
+    "STONEX PRECIOUS METALS LLC: registered + eligible / previous",
+    "STONEX PRECIOUS METALS LLC: registered + eligible / received",
+    "STONEX PRECIOUS METALS LLC: registered + eligible / withdrawn",
+    "STONEX PRECIOUS METALS LLC: registered + eligible / net_change",
+    "STONEX PRECIOUS METALS LLC: registered + eligible / adjustment",
+    "STONEX PRECIOUS METALS LLC: registered + eligible / today",
+    "TEXAS PRECIOUS METALS, LLC/registered: net movement",
+    "TEXAS PRECIOUS METALS, LLC/registered: balance bridge",
+    "TEXAS PRECIOUS METALS, LLC/eligible: net movement",
+    "TEXAS PRECIOUS METALS, LLC/eligible: balance bridge",
+    "TEXAS PRECIOUS METALS, LLC/total: net movement",
+    "TEXAS PRECIOUS METALS, LLC/total: balance bridge",
+    "TEXAS PRECIOUS METALS, LLC: registered + eligible / previous",
+    "TEXAS PRECIOUS METALS, LLC: registered + eligible / received",
+    "TEXAS PRECIOUS METALS, LLC: registered + eligible / withdrawn",
+    "TEXAS PRECIOUS METALS, LLC: registered + eligible / net_change",
+    "TEXAS PRECIOUS METALS, LLC: registered + eligible / adjustment",
+    "TEXAS PRECIOUS METALS, LLC: registered + eligible / today",
+    "all depositories = summary / registered/previous",
+    "all depositories = summary / registered/received",
+    "all depositories = summary / registered/withdrawn",
+    "all depositories = summary / registered/net_change",
+    "all depositories = summary / registered/adjustment",
+    "all depositories = summary / registered/today",
+    "all depositories = summary / pledged/previous",
+    "all depositories = summary / pledged/today",
+    "all depositories = summary / eligible/previous",
+    "all depositories = summary / eligible/received",
+    "all depositories = summary / eligible/withdrawn",
+    "all depositories = summary / eligible/net_change",
+    "all depositories = summary / eligible/adjustment",
+    "all depositories = summary / eligible/today",
+    "all depositories = summary / total/previous",
+    "all depositories = summary / total/received",
+    "all depositories = summary / total/withdrawn",
+    "all depositories = summary / total/net_change",
+    "all depositories = summary / total/adjustment",
+    "all depositories = summary / total/today"
+  ],
+  "parser_version": "0.1.0",
+  "sheet": "Daily Metal Stocks Report",
+  "file_type": "xls",
+  "provenance": {
+    "source": "CME",
+    "source_url": "https://www.cmegroup.com/delivery_reports/Gold_Stocks.xls",
+    "source_page": "https://www.cmegroup.com/solutions/clearing/operations-and-deliveries/nymex-delivery-notices.html",
+    "captured_at_utc": "2026-12-24T01:28:23.488341+00:00",
+    "raw_path": "raw/2026-12-22/d41e1a4a9ddeaf6e7d147fae77ee3a2f2cdadbbd2312d37608ed1e4fb4bb3bb0.xls",
+    "sha256": "d41e1a4a9ddeaf6e7d147fae77ee3a2f2cdadbbd2312d37608ed1e4fb4bb3bb0",
+    "bytes": 16896,
+    "method": "official_https_download",
+    "http_status": 200,
+    "final_url": "https://www.cmegroup.com/delivery_reports/Gold_Stocks.xls",
+    "headers": {
+      "Content-Type": "application/vnd.ms-excel",
+      "Content-Length": "16896",
+      "Last-Modified": "Wed, 23 Dec 2026 20:03:36 GMT",
+      "ETag": "\"b4526488c1451f0736de59f3c66dcf1a\"",
+      "Date": "Thu, 24 Dec 2026 01:28:23 GMT"
+    }
+  }
+}
