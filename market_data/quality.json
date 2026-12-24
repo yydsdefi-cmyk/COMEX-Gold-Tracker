@@ -1,7 +1,8 @@
 {
   "acceptance": "DEGRADED",
-  "generated_at_utc": "2026-12-23T05:12:47.816219+00:00",
+  "generated_at_utc": "2026-12-24T05:19:06.993458+00:00",
   "missing_or_unverified": [
+    "bea",
     "bls",
     "cnn",
     "ici"
@@ -15,23 +16,23 @@
   "sources": [
     {
       "error": null,
-      "fetched_at_utc": "2026-12-23T05:12:44.771030+00:00",
+      "fetched_at_utc": "2026-12-24T05:19:02.756060+00:00",
       "id": "aaii",
-      "response_sha256": "8d6834e8e2044d443ec9283cfb199593ea5448e3b6ab4177619062beabef9e70",
+      "response_sha256": "570a3706cd586f7419b2396cd33992fbf3312471949c051aa19cfe17cb71ff5e",
       "status": "OK",
       "url": "https://www.aaii.com/sentimentsurvey"
     },
     {
-      "error": null,
-      "fetched_at_utc": "2026-12-23T05:12:44.906316+00:00",
+      "error": "ValueError: BEA schedule structure changed",
+      "fetched_at_utc": "2026-12-24T05:19:03.078410+00:00",
       "id": "bea",
-      "response_sha256": "4c06246a6e6543d851564aef655cd93831c4e3d801bbfdbd7782609f28115b8a",
-      "status": "OK",
+      "response_sha256": "f130defcf168991f9cd2b0755e659a48d550a40fd7dc8af82e9081c842a5cd0d",
+      "status": "MISSING",
       "url": "https://www.bea.gov/news/schedule"
     },
     {
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "fetched_at_utc": "2026-12-23T05:12:41.419397+00:00",
+      "fetched_at_utc": "2026-12-24T05:18:57.795299+00:00",
       "id": "bls",
       "response_sha256": null,
       "status": "MISSING",
@@ -39,23 +40,23 @@
     },
     {
       "error": null,
-      "fetched_at_utc": "2026-12-23T05:12:45.654040+00:00",
+      "fetched_at_utc": "2026-12-24T05:19:05.148041+00:00",
       "id": "btc",
-      "response_sha256": "cd17e68dbc8edf653f5f4543be532f81bc42f7e050afa9ebb6cefda503723e56",
+      "response_sha256": "bfc77cf166698199b3559abca15fd7689c64014fa71f50aa15f189e19affbf09",
       "status": "OK",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?range=1mo&interval=1d"
     },
     {
       "error": null,
-      "fetched_at_utc": "2026-12-23T05:12:44.971407+00:00",
+      "fetched_at_utc": "2026-12-24T05:19:03.180812+00:00",
       "id": "cftc",
-      "response_sha256": "22a4ba4b9645ed4871b1d33580a0c756055e3fc9a087ab9e4889a4a82f91ff6a",
+      "response_sha256": "6473768ae57f2d3dcb84a516812b55a55372577f5e2f166f381d49fa05cc08fe",
       "status": "OK",
       "url": "https://www.cftc.gov/RSS/RSSGP/rssgp.xml"
     },
     {
       "error": null,
-      "fetched_at_utc": "2026-12-23T05:12:45.039181+00:00",
+      "fetched_at_utc": "2026-12-24T05:19:03.391761+00:00",
       "id": "clarity_bill",
       "response_sha256": "3b8e407ce323ae17e358dba738f5113dba047956e363c3d3fed4cc2bf2878aed",
       "status": "OK",
@@ -63,7 +64,7 @@
     },
     {
       "error": "HTTPError: HTTP Error 418: Unknown Error",
-      "fetched_at_utc": "2026-12-23T05:12:41.419397+00:00",
+      "fetched_at_utc": "2026-12-24T05:18:57.795299+00:00",
       "id": "cnn",
       "response_sha256": null,
       "status": "MISSING",
@@ -71,47 +72,47 @@
     },
     {
       "error": null,
-      "fetched_at_utc": "2026-12-23T05:12:45.099571+00:00",
+      "fetched_at_utc": "2026-12-24T05:19:03.600472+00:00",
       "id": "congress",
-      "response_sha256": "c93200679b09d53e811b4339aec35bdf345b4c778ee2993737baed639a8042ad",
+      "response_sha256": "28a0de053651df3d54c229d9d56385a65cc1a810eb7bbb185f4c9e0055ab0550",
       "status": "OK",
       "url": "https://www.govinfo.gov/rss/bills.xml"
     },
     {
       "error": null,
-      "fetched_at_utc": "2026-12-23T05:12:44.812729+00:00",
+      "fetched_at_utc": "2026-12-24T05:19:02.687777+00:00",
       "id": "crypto",
-      "response_sha256": "c64ad85cb5f87cd57217b1baff21febe3edcde7e14a73431ef18c81724212357",
+      "response_sha256": "3c8e97ca3d913d022a1fe45d919a030fe4e99a915bb44d76322830aa488a489c",
       "status": "OK",
       "url": "https://api.alternative.me/fng/?limit=31&format=json"
     },
     {
       "error": null,
-      "fetched_at_utc": "2026-12-23T05:12:45.484256+00:00",
+      "fetched_at_utc": "2026-12-24T05:19:04.606314+00:00",
       "id": "dxy",
-      "response_sha256": "214beeb0b3bf4461e9a4693bf1b7a191a038de5b7a6a6ad261860435a5963ba1",
+      "response_sha256": "f7510bf2871842315547df45d2b61f05f7eb7b7e41933128a6041e01449127b5",
       "status": "OK",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1mo&interval=1d"
     },
     {
       "error": null,
-      "fetched_at_utc": "2026-12-23T05:12:46.936130+00:00",
+      "fetched_at_utc": "2026-12-24T05:19:05.944883+00:00",
       "id": "eia_crude",
-      "response_sha256": "82d40cc9202fe0191b7a683fae424a1da54f6bb010c96ccb31805f30abdaf02f",
+      "response_sha256": "5750645e56f6df6c5bbee3a7730ffc0c52fe7efa38a809485fff0189f3efbf90",
       "status": "OK",
       "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCESTUS1&f=W"
     },
     {
       "error": null,
-      "fetched_at_utc": "2026-12-23T05:12:47.224509+00:00",
+      "fetched_at_utc": "2026-12-24T05:19:06.064772+00:00",
       "id": "eia_spr",
-      "response_sha256": "9433a5c3b427eddb4cf1fd885297d5f05bcc41345e57c02ed31e49368c751e55",
+      "response_sha256": "9429a3e644178ccb453bc6062b5e3b29a99cb1aa3e370a7a5defb385492f9df9",
       "status": "OK",
       "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCSSTUS1&f=W"
     },
     {
       "error": null,
-      "fetched_at_utc": "2026-12-23T05:12:45.097982+00:00",
+      "fetched_at_utc": "2026-12-24T05:19:03.501719+00:00",
       "id": "fed",
       "response_sha256": "03d9767b44f826f3c4acda79854cba87ea297f564f4b44a51fd6948f7e4dadcd",
       "status": "OK",
@@ -119,23 +120,23 @@
     },
     {
       "error": null,
-      "fetched_at_utc": "2026-12-23T05:12:45.182829+00:00",
+      "fetched_at_utc": "2026-12-24T05:19:03.851055+00:00",
       "id": "federal_register",
-      "response_sha256": "4919a7a439a61d4caa7c166c2c8fc3ffe1ca025f3a57318e4102fb030ca070d7",
+      "response_sha256": "02f0bb542e4d88bad716803e5ae05d196c4652c9fdfc880f705f7f9d202a1aff",
       "status": "OK",
-      "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bpublication_date%5D%5Bgte%5D=2026-12-16&conditions%5Bpublication_date%5D%5Blte%5D=2026-12-22&order=oldest&per_page=100&page=1"
+      "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bpublication_date%5D%5Bgte%5D=2026-12-17&conditions%5Bpublication_date%5D%5Blte%5D=2026-12-23&order=oldest&per_page=100&page=1"
     },
     {
       "error": null,
-      "fetched_at_utc": "2026-12-23T05:12:44.925337+00:00",
+      "fetched_at_utc": "2026-12-24T05:19:03.064747+00:00",
       "id": "fomc",
-      "response_sha256": "e0538b9c4510ff4f304b30d8e353f47c7a2b96e03d0f95ff5e11dc36bd93363b",
+      "response_sha256": "e42106c14d0ac4986140a2af014e6d1aad0eb824cff01d959ff3e9ea33ddfa7a",
       "status": "OK",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     },
     {
       "error": null,
-      "fetched_at_utc": "2026-12-23T05:12:45.032033+00:00",
+      "fetched_at_utc": "2026-12-24T05:19:03.570776+00:00",
       "id": "genius_bill",
       "response_sha256": "43ac5572487c0604f84292116caad45ade9e9f97153de0b77e94987eb4566559",
       "status": "OK",
@@ -143,15 +144,15 @@
     },
     {
       "error": null,
-      "fetched_at_utc": "2026-12-23T05:12:45.598000+00:00",
+      "fetched_at_utc": "2026-12-24T05:19:04.962854+00:00",
       "id": "gold",
-      "response_sha256": "28ee2dc6a7a80761d00cdf17629f5ad2f7d8ed7ab68cd96c0d6e5208653f5026",
+      "response_sha256": "00e9a36f1d14cfd67cbe2a76d848a0b1ada27f07de25f146c78dba7865edf953",
       "status": "OK",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=1mo&interval=1d"
     },
     {
       "error": "HTTPError: HTTP Error 403: Forbidden",
-      "fetched_at_utc": "2026-12-23T05:12:41.419397+00:00",
+      "fetched_at_utc": "2026-12-24T05:18:57.795299+00:00",
       "id": "ici",
       "response_sha256": null,
       "status": "MISSING",
@@ -159,23 +160,23 @@
     },
     {
       "error": null,
-      "fetched_at_utc": "2026-12-23T05:12:45.365005+00:00",
+      "fetched_at_utc": "2026-12-24T05:19:04.241699+00:00",
       "id": "nasdaq",
-      "response_sha256": "2e85fdeba1ff5260df52d673e2898485d34511dd873adbaf3d8d677a91be459a",
+      "response_sha256": "4e8ed39987ffb4015c1b8ba617526f9bee7bcc4ddf805500c7927aa753613716",
       "status": "OK",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?range=1mo&interval=1d"
     },
     {
       "error": null,
-      "fetched_at_utc": "2026-12-23T05:12:45.157086+00:00",
+      "fetched_at_utc": "2026-12-24T05:19:03.615606+00:00",
       "id": "nyfed_calendar",
-      "response_sha256": "de931f84d6272582265ca723b122ff4ed5da6050b56378534e2a10b49e1a2d07",
+      "response_sha256": "2a7b3b74f5f6fd1ea2f2ee7f050f8a48ef7ea856780d2c9eeffac7c7cdfddb31",
       "status": "OK",
       "url": "https://www.newyorkfed.org/research/calendars/nationalecon_cal"
     },
     {
       "error": null,
-      "fetched_at_utc": "2026-12-23T05:12:45.056702+00:00",
+      "fetched_at_utc": "2026-12-24T05:19:03.419361+00:00",
       "id": "occ",
       "response_sha256": "eb3fcab39e4436936388ec76aa91826c018ead4ec26b1c4b1069c7e49bd6cf0b",
       "status": "OK",
@@ -183,7 +184,7 @@
     },
     {
       "error": null,
-      "fetched_at_utc": "2026-12-23T05:12:44.973243+00:00",
+      "fetched_at_utc": "2026-12-24T05:19:03.195678+00:00",
       "id": "sec",
       "response_sha256": "f5ba28b640500354a22c457286d60a8eac221fdb2811958244ff07ff4403458a",
       "status": "OK",
@@ -191,89 +192,89 @@
     },
     {
       "error": null,
-      "fetched_at_utc": "2026-12-23T05:12:45.308182+00:00",
+      "fetched_at_utc": "2026-12-24T05:19:04.056300+00:00",
       "id": "sp500",
-      "response_sha256": "b1d3588f3190f7c8c91692fea31d7db38ba3a4abb3c827f2d72388cba6988778",
+      "response_sha256": "f963129cc0be09ca96057faa228db6b6841931b31e2d26a20970f5576f7c69d7",
       "status": "OK",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1mo&interval=1d"
     },
     {
       "error": null,
-      "fetched_at_utc": "2026-12-23T05:12:44.977406+00:00",
+      "fetched_at_utc": "2026-12-24T05:19:02.871391+00:00",
       "id": "srf",
-      "response_sha256": "fe19dbf0afce316dd9d60ae8aabb40a9e34d086fed6e5ddd7c1aac09dd45faed",
+      "response_sha256": "1bd22a658f800c03a6f4128f1af288b6f914fdc2c90c59524ece969792b08e68",
       "status": "OK",
       "url": "https://markets.newyorkfed.org/api/rp/repo/all/results/lastTwoWeeks.json"
     },
     {
       "error": null,
-      "fetched_at_utc": "2026-12-23T05:12:44.832725+00:00",
+      "fetched_at_utc": "2026-12-24T05:19:03.035587+00:00",
       "id": "treasury",
-      "response_sha256": "f109f99d1dd706902b525776c07ddadac3a3e210de762a41b7df21d8abe6a0d4",
+      "response_sha256": "188ca6b60c8a2846573dd4aca4b0d9d01cb0b5eabe4927b1ebf1f33bd36d7c66",
       "status": "OK",
       "url": "https://www.treasurydirect.gov/TA_WS/securities/announced?format=json&days=30"
     },
     {
       "error": null,
-      "fetched_at_utc": "2026-12-23T05:12:45.191286+00:00",
+      "fetched_at_utc": "2026-12-24T05:19:03.702587+00:00",
       "id": "treasury_news",
-      "response_sha256": "9bbe2e5005b591fd8a2d36e5bf9ae635c35747ab3b9c6adfa28caa5bad53b0eb",
+      "response_sha256": "03a4ae1a732150321d78835a807602ba7ff3f269bef06f77ed2092fe5b8788d3",
       "status": "OK",
       "url": "https://home.treasury.gov/news/press-releases"
     },
     {
       "error": null,
-      "fetched_at_utc": "2026-12-23T05:12:45.424174+00:00",
+      "fetched_at_utc": "2026-12-24T05:19:04.414140+00:00",
       "id": "us10y",
-      "response_sha256": "b092e053133940ce49db5fe64a548327f94d66eb170f8f1c59324b6f14d72534",
+      "response_sha256": "48a6a42319fa702947f33f42b0663230559b45d99c05a490b4bbf3b11cabe533",
       "status": "OK",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?range=1mo&interval=1d"
     },
     {
       "error": null,
-      "fetched_at_utc": "2026-12-23T05:12:45.237812+00:00",
+      "fetched_at_utc": "2026-12-24T05:19:03.835944+00:00",
       "id": "ust_curve",
-      "response_sha256": "cb07093bf4dca7cc79920f6a29bdb2d11d9e2fb8c794ec92f35f96f9c0d33fab",
+      "response_sha256": "5d8af37f48dbde974833d672ac9d5c61959897fbbf2ada7d84d2004cca038331",
       "status": "OK",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
     },
     {
       "error": null,
-      "fetched_at_utc": "2026-12-23T05:12:44.751721+00:00",
+      "fetched_at_utc": "2026-12-24T05:19:02.602458+00:00",
       "id": "vix",
-      "response_sha256": "eee6753fa0f8f8d9e3263b55ac61e1a9eacc149b01f64a06e77d9e72a401462c",
+      "response_sha256": "3fdd66aef42810429c456fee4b8e48dc78909329f7129c5d35cb265f564f6baf",
       "status": "OK",
       "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
     },
     {
       "error": null,
-      "fetched_at_utc": "2026-12-23T05:12:44.740738+00:00",
+      "fetched_at_utc": "2026-12-24T05:19:02.580912+00:00",
       "id": "vix3m",
-      "response_sha256": "a7b5c077310a72dabe5be4ef91cac252e5ed06692946199eebad40d5a4ce138d",
+      "response_sha256": "0b1667e41a35c4bb3739cd677d6c5d7b80c9d5bb3defa0309f6d751b8d2e6381",
       "status": "OK",
       "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv"
     },
     {
       "error": null,
-      "fetched_at_utc": "2026-12-23T05:12:45.114806+00:00",
+      "fetched_at_utc": "2026-12-24T05:19:03.671879+00:00",
       "id": "whitehouse",
-      "response_sha256": "bc7a4e82f39233ba9060af6843ea525e16405a1c525841cdd5e2963892e3af84",
+      "response_sha256": "99f06d40096fa1a4e0d375039a3e3d0b4d64af011c257ce5a2d65d69841bc7fc",
       "status": "OK",
       "url": "https://www.whitehouse.gov/presidential-actions/feed/"
     },
     {
       "error": null,
-      "fetched_at_utc": "2026-12-23T05:12:45.540088+00:00",
+      "fetched_at_utc": "2026-12-24T05:19:04.779996+00:00",
       "id": "wti",
-      "response_sha256": "4ee5df3ebf2f99508eff9fd58cbb5ffca766cf550db2ca8464e27957dec9175a",
+      "response_sha256": "56cd1c847456ed098342216837926a4990f112bfa5fb3fa1a6781e7eb19ddd5c",
       "status": "OK",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?range=1mo&interval=1d"
     },
     {
       "error": null,
-      "fetched_at_utc": "2026-12-23T05:12:47.815856+00:00",
+      "fetched_at_utc": "2026-12-24T05:19:06.993120+00:00",
       "id": "comex",
-      "response_sha256": "461bb0d5045affece27ded38b57f6ad80f0031abea422e50035950ef33a0cb02",
+      "response_sha256": "9f822e8d725517b12706242c16860f726ffec09e47c7108ea3170d16dc6e75e9",
       "status": "OK",
       "url": "https://api.github.com/repos/yydsdefi-cmyk/COMEX-Gold-Tracker"
     }
