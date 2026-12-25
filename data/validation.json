@@ -3,7 +3,6 @@
   "target_count": 20,
   "verified_report_count": 12,
   "candidate_dates": [
-    "2026-11-25",
     "2026-11-26",
     "2026-11-27",
     "2026-11-30",
@@ -22,25 +21,10 @@
     "2026-12-17",
     "2026-12-18",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
   ],
   "verified": [
-    {
-      "activity_date": "2026-11-25",
-      "report_date": "2026-11-27",
-      "sha256": "e2b1d803a16be70907ea1fc9c21fbd75f2ea59515241ea2db7dac160f0fd9ed6",
-      "source_url": "https://www.cmegroup.com/delivery_reports/Gold_Stocks.xls",
-      "archive_url": null,
-      "archive_timestamp_utc": null,
-      "cdx_digest_verified": null,
-      "checks_passed": 164,
-      "verified_values_oz": {
-        "total": 22612937.353,
-        "registered": 14228857.921,
-        "eligible": 8384079.432
-      },
-      "provenance_method": "official_https_download"
-    },
     {
       "activity_date": "2026-12-07",
       "report_date": "2026-12-08",
@@ -216,6 +200,22 @@
         "eligible": 8640301.593
       },
       "provenance_method": "official_https_download"
+    },
+    {
+      "activity_date": "2026-12-23",
+      "report_date": "2026-12-24",
+      "sha256": "5cc67effa7277b46c67c6d81a716d97c7d2111a5467807920e2985b00391b737",
+      "source_url": "https://www.cmegroup.com/delivery_reports/Gold_Stocks.xls",
+      "archive_url": null,
+      "archive_timestamp_utc": null,
+      "cdx_digest_verified": null,
+      "checks_passed": 164,
+      "verified_values_oz": {
+        "total": 21899369.043,
+        "registered": 13259067.36,
+        "eligible": 8640301.683
+      },
+      "provenance_method": "official_https_download"
     }
   ],
   "not_obtained_dates": [
@@ -228,7 +228,7 @@
     "2026-12-04",
     "2026-12-08"
   ],
-  "total_observation_count": 74,
+  "total_observation_count": 75,
   "history_continuity_issues": [
     {
       "prior_activity_date": "2026-09-18",
