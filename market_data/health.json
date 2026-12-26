@@ -1,14 +1,22 @@
 {
-  "historical_rows": 1790,
-  "last_generated_at_utc": "2026-12-25T05:01:33.641316+00:00",
+  "historical_rows": 1793,
+  "last_generated_at_utc": "2026-12-26T05:00:03.099281+00:00",
   "outputs": [
     {
-      "capture_id": "e280a6442536c08ab2f692cd531e9ed24df231f38e58ed552d7dcad1c1b67300",
-      "date": "2026-12-25",
+      "capture_id": "38857da32c52d98499b3598f7016c3efa4273272d3f76c8441ef8b6faa94466f",
+      "date": "2026-12-26",
       "degraded": true,
-      "generated_at_utc": "2026-12-25T05:01:33.641316+00:00",
+      "generated_at_utc": "2026-12-26T05:00:03.099281+00:00",
       "kind": "daily",
-      "revision": "8b57a7f9b412a0924550"
+      "revision": "be94b8744c357ab2e53e"
+    },
+    {
+      "capture_id": "38857da32c52d98499b3598f7016c3efa4273272d3f76c8441ef8b6faa94466f",
+      "date": "2026-12-26",
+      "degraded": true,
+      "generated_at_utc": "2026-12-26T05:00:03.099281+00:00",
+      "kind": "weekly",
+      "revision": "1a793fb3f16a76335997"
     }
   ],
   "quality": "DEGRADED",
