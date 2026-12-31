@@ -1,18 +1,18 @@
 # COMEX Gold — 官方库存数据
 
-数据生成时间：2026-12-30T01:52:43.784259+00:00
+数据生成时间：2026-12-31T01:42:44.845033+00:00
 更新状态：OK；数据时效：WITHIN_AGE_LIMIT
-库存日期（Activity Date）：**2026-12-28**；报告日期：2026-12-29
+库存日期（Activity Date）：**2026-12-29**；报告日期：2026-12-30
 
 单位：troy oz（金衡盎司）；保持 CME Gold Stocks 原始 Combined Total 口径（GC/4GC）。
 
 | 项目 | 库存 | 单日变化 | 单日变化 % |
 |---|---:|---:|---:|
-| Combined Total | 21,802,787.439 | -32,054.547 | -0.146805% |
-| Registered | 13,258,102.830 | +0.000 | 0.000000% |
-| Eligible | 8,544,684.609 | -32,054.547 | -0.373738% |
+| Combined Total | 21,748,645.155 | -54,142.284 | -0.248327% |
+| Registered | 13,225,887.528 | -32,215.302 | -0.242986% |
+| Eligible | 8,522,757.627 | -21,926.982 | -0.256615% |
 
-Registered Ratio：60.809210%
+Registered Ratio：60.812466%
 库存变化分级：NORMAL（用户阈值，非 CME 风险评级）。
 
 单日变化直接核对 CME PREV TOTAL 与 TOTAL TODAY；不补造前一个日期的历史记录。
@@ -28,10 +28,10 @@ Registered Ratio：60.809210%
 
 Pledged 已在 Registered 内，不另加；Eligible 单独下降不等于交割黄金短缺。
 Registered 快速下降标记：False；连续下降标记：None
-原始报告 SHA-256：`fc71329fafe9676f1eb6fb9bbbd90bbe15885836133b06cc49e000173fe61b02`
-原始文件：`raw/2026-12-28/fc71329fafe9676f1eb6fb9bbbd90bbe15885836133b06cc49e000173fe61b02.xls`
+原始报告 SHA-256：`3c359e6433609f3d69c6c6f9b3867ba07a46bbbde42068716404e10b06cb1d22`
+原始文件：`raw/2026-12-29/3c359e6433609f3d69c6c6f9b3867ba07a46bbbde42068716404e10b06cb1d22.xls`
 
-20 日核验进度：14/20（INCOMPLETE）。
+20 日核验进度：15/20（INCOMPLETE）。
 未取得日期只是工作日候选，不代表已确认的 CME 交易日。
 来源：[CME Gold Stocks 原始文件](https://www.cmegroup.com/delivery_reports/Gold_Stocks.xls)；[官方入口](https://www.cmegroup.com/solutions/clearing/operations-and-deliveries/nymex-delivery-notices.html)。
 
