@@ -787,7 +787,8 @@
       "Content-Length": "16896",
       "Last-Modified": "Thu, 31 Dec 2026 19:04:04 GMT",
       "ETag": "\"6d4cd15ba05301eb619845126ae5f4ff\"",
-      "Date": "Fri, 01 Jan 2027 01:54:30 GMT"
-    }
+      "Date": "Sat, 02 Jan 2027 01:58:44 GMT"
+    },
+    "last_verified_at_utc": "2027-01-02T01:58:44.857182+00:00"
   }
 }

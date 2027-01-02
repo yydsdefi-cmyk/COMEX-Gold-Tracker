@@ -1,7 +1,7 @@
 {
-  "attempted_at_utc": "2027-01-01T01:54:30.305111+00:00",
+  "attempted_at_utc": "2027-01-02T01:58:44.617671+00:00",
   "source_url": "https://www.cmegroup.com/delivery_reports/Gold_Stocks.xls",
-  "status": "OK",
+  "status": "UNCHANGED",
   "imported_reports": 1,
   "observations": [
     {
